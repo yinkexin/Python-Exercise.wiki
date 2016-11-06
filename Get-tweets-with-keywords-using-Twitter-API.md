@@ -1,6 +1,4 @@
 
-#Get tweets with keywords using Twitter API
-
 In order to access Twitter data, we need to register our application at http://apps.twitter.com and create a new app.
 
 When the new app was created, we can find the **Consumer Key**, **Consumer Secret**, **Access Token**, and **Access Token Secret** were given under the **Keys and Access Tokens** tab. All of them are needed to authenticate our application.
