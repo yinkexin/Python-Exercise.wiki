@@ -28,7 +28,7 @@ The use of Search API is simple, as it has a lot of parameters available for us 
 
 ### * Streaming API
 
-The use of Streaming API is a little bit complicated. Once the connection is established to a streaming endpoint, twitter can push tweets to us synchronously. As we need to wait a little bit longer for a tweet with keyword "chase sapphire reserve", so the code was set to get tweets with keyword "chase", "sapphire", or "reserve". Part of the code was shown below. 
+The use of Streaming API is a little bit complicated. Once the connection is established to a streaming endpoint, twitter can push tweets to us synchronously (see https://dev.twitter.com/streaming/public). As we need to wait a little bit longer for a tweet with keyword "chase sapphire reserve", so the code was set to get tweets with keyword "chase", "sapphire", or "reserve". Part of the code was shown below. 
 
 
     #Custom StreamListener for streaming Twitter data.
