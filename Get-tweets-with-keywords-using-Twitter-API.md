@@ -67,7 +67,7 @@ The use of Streaming API is a little bit complicated. Once the connection is est
         twitter_stream = Stream(auth, CustomListener(query_fname))
         twitter_stream.filter(track=query, async=True)
 
-The full code and running result was pushed on https://github.com/yinkexin/Python-Exercise.
+The full code was pushed on https://github.com/yinkexin/Python-Exercise.
 
 ### Reference:
 Bonzanini, M. (2016). Mastering social media mining with Python.
